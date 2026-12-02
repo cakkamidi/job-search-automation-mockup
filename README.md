@@ -4,7 +4,7 @@ A pipeline that collects jobs from 12+ sources twice a day, filters them by my r
 
 [![Preview](preview.png)](https://cakkamidi.github.io/job-search-automation-mockup/)
 
-**[Open the live mockup](https://cakkamidi.github.io/job-search-automation-mockup/)** · [Full case study](https://cakkamidi.github.io/projects/job-search-automation.html)
+**[Open the interactive mockup](https://cakkamidi.github.io/job-search-automation-mockup/)**: drag, sort, tick and click through it · [Full case study](https://cakkamidi.github.io/projects/job-search-automation.html)
 
 ## What it shows
 - A collector that costs nothing to run
